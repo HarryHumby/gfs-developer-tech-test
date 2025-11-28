@@ -1,23 +1,18 @@
-Sorry, I got a little engrossed in the code and spent more time than I intended. I stopped coding around 2 hours in, decided to write a quick test to show
-I can do that, but they would have been much more extensive in real life, and then I started writing this README.
+Sorry, I got a little engrossed in the code and spent more time than I intended. I stopped coding around 2 hours in, decided to write a quick test to show I can do that, but they would have been much more extensive in real life, and then I started writing this README.
 
 I write comments as I write. They begin with "HH:"
 Those will give you a good idea of what my thought process was while writing the code.
 
-I think the way that I decided to implement this was probably more complex than it needed to be for this proof of concept, but I really liked the
-idea of having a system that could be updated without a code or build change. There would only need to be code updates whenever we need a new transformation,
-but as that transformation coverage increases, we'll need to do that less and less. I designed three simple transformations based on the data I had to
-transform, but in a bigger system we would probably create a good dozen or more transformations to cover a wide variety of use cases, and then add more
-as they come up. The benefit of how I've approached this is that we can also update existing integrations with ease, so if a customer suddenly decides
-they want to rename their fields in their CSV's, or the system they use is updated and now exports differently, we can easily accomodate those changes,
+I think the way that I decided to implement this was probably more complex than it needed to be for this proof of concept, but I really liked the idea of having a system that could be updated without a code or build change. There would only need to be code updates whenever we need a new transformation,
+but as that transformation coverage increases, we'll need to do that less and less. I designed three simple transformations based on the data I had to transform, but in a bigger system we would probably create a good dozen or more transformations to cover a wide variety of use cases, and then add more
+as they come up. The benefit of how I've approached this is that we can also update existing integrations with ease, so if a customer suddenly decides they want to rename their fields in their CSV's, or the system they use is updated and now exports differently, we can easily accomodate those changes,
 liekly without a code change (unless we need a new transformation).
 
 One extension I would make would be to update the transformations so that they can be called one after another to perform more complex transformations.
 I already had that idea in my head which is why I designed the fieldMaps as arrays, so it would be easy to plug that functionality in.
 
-The next big extension would be to design a nice user interface for designing these field mappings. Initially used internally by our team to manage,
-and create new ones. But one day we might even open that tool up to specific technically inclined end users so that they can manage this themselves.
-Kind of writing ourselves out of the job there, but I'd rather work on more functionality than spending my time updating existing integrations.
+The next big extension would be to design a nice user interface for designing these field mappings. Initially used internally by our team to manage, and create new ones. But one day we might even open that tool up to specific technically inclined end users so that they can manage this themselves.
+Kind of writing ourselves out of the job there, but I'd rather work on more functionality than spending my time updating existing integrations. 
 
 Please, please give me a ping if you have any questions about my thought process or the code itself. I'd love to talk through it!
 
