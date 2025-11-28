@@ -1,0 +1,75 @@
+type: collection.insomnia.rest/5.0
+name: GFS Technical Test
+meta:
+  id: wrk_535144d806ae458fb55d8aa8c2da9f80
+  created: 1764332724169
+  modified: 1764343943813
+  description: ""
+collection:
+  - url: http://localhost:8080/consignment/ad35d7b2-7b13-44e2-a1e0-266583904636
+    name: DPD
+    meta:
+      id: req_ede17a75096a40998530d5419329676f
+      created: 1764332724355
+      modified: 1764341499357
+      isPrivate: false
+      description: ""
+      sortKey: -1764332724356
+    method: POST
+    body:
+      mimeType: application/octet-stream
+      fileName: C:\Users\harry\Documents\Projects\GFS\Developer Tech
+        Test\Resources\DPD_Test.csv
+    headers:
+      - name: Content-Type
+        value: text/csv
+      - name: User-Agent
+        value: insomnia/11.6.1
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/consignment/2af5a238-b46b-4417-9208-afefb3311f11
+    name: Evri
+    meta:
+      id: req_3f03e5b7f4d749c6adacb50474c12992
+      created: 1764341513846
+      modified: 1764341529106
+      isPrivate: false
+      description: ""
+      sortKey: -1758158989737
+    method: POST
+    body:
+      mimeType: application/octet-stream
+      fileName: C:\Users\harry\Documents\Projects\GFS\Developer Tech
+        Test\Resources\Evri_Test.csv
+    headers:
+      - name: Content-Type
+        value: text/csv
+      - name: User-Agent
+        value: insomnia/11.6.1
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_48cee603cdc25c8019d577e0126c351086ffbb56
+    created: 1764332724182
+    modified: 1764332724182
+environments:
+  name: Base Environment
+  meta:
+    id: env_48cee603cdc25c8019d577e0126c351086ffbb56
+    created: 1764332724177
+    modified: 1764332724177
+    isPrivate: false
